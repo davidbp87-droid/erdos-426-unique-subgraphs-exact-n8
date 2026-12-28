@@ -81,7 +81,7 @@ Independent checks:
 OEIS term searches for 2,3,4,7,11,34 and for 2,3,4,7,11,34,133,1164 and
 34,133,1164 returned no results (no sequence, hence no b-file/Links to
 check); Zenodo API searches for "Erdos 426" and "unique subgraphs" + Erdos
-returned 0 records; DataCite API returned no usable response; the Erdős
+returned 0 records; DataCite API returned one irrelevant thesis; the Erdős
 Problem a Day board lists #426 as DISPROVED (Bradač–Christoph) with no
 submission on finite values located; teorth/erdosproblems has no issue on
 unique subgraphs of #426. This is a negative search, not a priority claim:
